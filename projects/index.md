@@ -80,6 +80,24 @@ simplified, object-oriented interface that is compatible with the
 ```
 
 
+### InteractiveGMT (iGMT)
+
+An interactive Qt + VTK desktop application built on GMT.jl that puts GMT's power behind menus and dialogs:
+view grids, images, point clouds and solids in 2-D or 3-D, and run geophysical, satellite and grid tools.
+Plotting is done by GMT, either via GMT.jl scripts or a graphical script tool.
+
+```{raw} html
+<ul class="fa-ul">
+   <li><i class="fa-li fa fa-book fa-fw"></i>
+      <a href="https://www.generic-mapping-tools.org/InteractiveGMT/dev/">Documentation</a>
+   </li>
+   <li><i class="fa-li fab fa-github fa-fw"></i>
+      <a href="https://github.com/GenericMappingTools/InteractiveGMT">GenericMappingTools/iGMT</a>
+   </li>
+</ul>
+```
+
+
 ## Software relying on GMT
 
 ### GMTSAR
